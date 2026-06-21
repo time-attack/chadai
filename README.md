@@ -17,6 +17,8 @@ https://www.youtube.com/watch?v=1qN_2TeXIIE
 > raises real consent and privacy concerns. Don't point it at real people you
 > haven't been authorized to contact. No real user data is included in this repo.
 
+MODEL IS LIVE AT https://www.hud.ai/models/2b41661e-ba47-4d5e-8c30-b23029d2d654?tab=overview
+
 ---
 
 ## How it works
