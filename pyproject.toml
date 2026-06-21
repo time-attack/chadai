@@ -1,0 +1,33 @@
+[project]
+name = "chadai"
+version = "0.1.0"
+description = "ChadAI — RL pickup-line optimizer for Tinder/Hinge (HUD Hackathon)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "hud-python>=0.5.26",
+    "browser-use==0.11.13",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "websockets>=14.0",
+    "sqlalchemy>=2.0.0",
+    "aiosqlite>=0.20.0",
+    "pillow>=11.0.0",
+    "python-dotenv>=1.0.0",
+    "httpx>=0.28.0",
+    "pydantic-settings>=2.0.0",
+    "playwright>=1.49.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.hud]
+name = "chadai"
+
+[tool.setuptools.packages.find]
+include = ["chadai*", "api*"]
+
+[tool.setuptools]
+py-modules = ["env", "tasks"]

@@ -1,0 +1,52 @@
+# ─── Secrets / credentials (NEVER commit) ──────────────────────────────────
+.env
+.env.*
+!.env.example
+.hinge_auth.json
+*.har
+*token*.json
+
+# ─── Real people's data / PII (privacy — do not publish) ───────────────────
+chadai.db
+*.db
+*.sqlite
+*.sqlite3
+screenshots/
+*.png
+hud_traces/
+scripts/recordings/
+match_probe.json
+
+# ─── Learned runtime state (local) ─────────────────────────────────────────
+gen_policy.json
+line_policy.json
+*.policy.json
+.agent_state.json
+logs/
+/tmp/
+
+# ─── Python ────────────────────────────────────────────────────────────────
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ─── Node / Next.js (dashboard) ────────────────────────────────────────────
+node_modules/
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+.next/
+dist/
+
+# ─── OS / editor / tooling ─────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+# Claude Code local settings (personal paths)
+.claude/
