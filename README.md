@@ -1,9 +1,16 @@
 # ChadAI 🗿
 
-An AI agent that runs your dating apps end-to-end: it reads a real profile,
-writes an opener with an LLM, sends it, detects a **real** match, and learns
-which openers work via a reinforcement-learning bandit — across **Match.com,
-Tinder, and Hinge**.
+Dating in SF sucks, no one wants to talk about it though. The competition is immense, the gender 
+ratio does not favor men, and on top of that most of us are juggling internships and 
+startups. ChadAI automates dating apps for you, but not just by swiping yes on everyone.
+It automatically generates clever pickup lines based on the recipient's profile and 
+tracks if that pickup line theme was a match or not. The quality of the pickup line
+gets logged (match or no match) to train a model using RL to make the perfect pickup lines.
+
+I HIGHLY RECOMMEND watching the demo video at 
+https://www.youtube.com/watch?v=1qN_2TeXIIE
+
+
 
 > ⚠️ **Disclaimer.** This is a research/hackathon project. Automating dating
 > apps violates their Terms of Service, and messaging people without disclosure
